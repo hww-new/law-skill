@@ -1,4 +1,4 @@
-# hermes-skill
+# law-skill
 
 个人维护的 [Hermes Agent](https://hermes-agent.nousresearch.com/docs) 技能库。
 
