@@ -15,8 +15,16 @@
 ### 方式一：Hermes 命令行
 
 ```bash
-hermes skills install hww-new/hermes-skill --skill procuratorial-documents
+hermes skills install hww-new/hermes-skill/procuratorial-documents
 ```
+
+也可以先用 `inspect` 预览，不安装：
+
+```bash
+hermes skills inspect hww-new/hermes-skill/procuratorial-documents
+```
+
+本仓库已被 [skills.sh](https://skills.sh/hww-new/hermes-skill/procuratorial-documents) 索引，可直接在 Hermes 里 `hermes skills search 检察` 找到。
 
 ### 方式二：手动复制
 
