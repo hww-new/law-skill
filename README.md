@@ -1,4 +1,4 @@
-# hermes-skills
+# hermes-skill
 
 个人维护的 [Hermes Agent](https://hermes-agent.nousresearch.com/docs) 技能库。
 
@@ -15,14 +15,14 @@
 ### 方式一：Hermes 命令行
 
 ```bash
-hermes skills install <owner>/hermes-skills --skill procuratorial-documents
+hermes skills install hww-new/hermes-skill --skill procuratorial-documents
 ```
 
 ### 方式二：手动复制
 
 ```bash
-git clone https://github.com/<owner>/hermes-skills.git
-cp -r hermes-skills/skills/procuratorial-documents ~/.hermes/skills/productivity/
+git clone https://github.com/hww-new/hermes-skill.git
+cp -r hermes-skill/skills/procuratorial-documents ~/.hermes/skills/productivity/
 ```
 
 Windows 下的 Hermes 技能目录通常是：
@@ -36,7 +36,7 @@ Windows 下的 Hermes 技能目录通常是：
 ## 目录结构
 
 ```
-hermes-skills/
+hermes-skill/
 ├─ README.md
 ├─ LICENSE
 ├─ .gitignore
